@@ -1,0 +1,12 @@
+/vendor/
+/.phpunit.cache/
+/build/
+*.phar
+.php-cs-fixer.cache
+.DS_Store
+.idea/
+
+# Internal working documents — spec, implementation plan, progress log.
+# They name a local reference store and are not part of the published project.
+/docs/superpowers/
+/docs/PROGRESS.md

@@ -1,0 +1,39 @@
+{
+    "name": "beljic/locksmith-mcp",
+    "description": "MCP server exposing Magento 1 / OpenMage internals to AI coding agents",
+    "type": "library",
+    "keywords": ["magento1", "openmage", "mcp", "model-context-protocol", "ai"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dejan Beljic"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-json": "*",
+        "mcp/sdk": "^0.7.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.58",
+        "phpstan/phpstan": "^1.11",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Locksmith\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Locksmith\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/locksmith"
+    ],
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
