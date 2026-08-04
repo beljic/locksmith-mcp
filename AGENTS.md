@@ -38,6 +38,10 @@ The implementation plan, 20 tasks with TDD steps and concrete code, is
 4. **Every list tool** takes `limit`, `offset`, `verbosity` (`minimal|standard|full`) and returns
    `{items, total, truncated}`.
 5. **A tool never throws out of the wrapper.** Errors come back as structured content.
+6. **Nothing identifying a real store enters this repository.** No client name, no absolute path,
+   no hostname, no module list, no store data — not in code, documentation, test fixtures or
+   commit messages. Live-call output is read and discarded. Check before pushing:
+   `git grep -niE '/Users/|/home/' -- . ':!composer.lock'` must come back empty.
 
 ## Layout
 
